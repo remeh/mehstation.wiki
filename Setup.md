@@ -18,12 +18,11 @@ So, to import all the platforms managed by an `EmulationStation` install, the im
 
 ### Create the platforms in the mehstation database
 
-To start importing a platform, you must start by creating it in `mehstation-config`. First, start by launching `mehstation-config` and opening your mehstation `database.db` file.
+To start importing a platform, you must first create it in `mehstation-config`. Launch `mehstation-config` and open your mehstation `database.db` file.
 
 **TODO** Load the mehstation database.db file
 
-
-Then, creates the new platform we’ll import from `EmulationStation`:
+Then, create the new platform we will import from `EmulationStation`:
 
 ![Create a new platform.](http://c.remy.io/tsFJPY7w)
 
@@ -31,7 +30,7 @@ A prompt will ask you the wanted name for this platform. After having provided a
 
 ![Note the assigned number](http://c.remy.io/EdqdqLvf)
 
-Note the number appeared near to the platform’s name : it is the internal ID of the platform in mehstation. You’ll need it to import the `gamelist.xml` file into this platform.
+Note the appeared number near the platform’s name : it is the internal ID of the platform in mehstation. You’ll need it to import the `gamelist.xml` file into this platform.
 
 ### Import the gamelist.xml into the platform configuration
 

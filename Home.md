@@ -13,4 +13,4 @@ Quick drawing to understand what's going on:
 
 Go to the page : [Configuration](Configuration).
 
-Maybe you already have some emulators configured into EmulationStation and so you'll maybe want to [Import from EmulationStation](Import from EmulationStation).
+Maybe you already have some emulators configured into EmulationStation and so you'll want to [Import from EmulationStation](Import from EmulationStation).

@@ -1,0 +1,1 @@
+ Clean setup page

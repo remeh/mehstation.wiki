@@ -35,11 +35,9 @@ If you were previously using `EmulationStation`, you can import your existing co
 
 Creating a platform is easy : launch `mehstation-config` and go to the menu `File > Open` then select your `database.db` to open it.
 
-Your database.db is ready for edition. To create a platform, click on the '+' button in the bottom left of the window. The name of the platform will be prompted, and when finally provided, the platform will be added.
+Your database.db is ready for edition. To create a platform, click on the 'Add platform' button in the bottom left of the window. The name of the platform will be prompted, and when finally provided, the platform will be added.
 
 ![Create a new platform.](http://c.remy.io/tsFJPY7w)
 
-### 2. From EmulationStation
+#### Step 3 - Configuring a platform
 
-
-** TODO **

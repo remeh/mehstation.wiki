@@ -9,13 +9,9 @@
 Quick drawing to understand what's going on:
 ![](http://c.remy.io/VwK1v4XM)
 
-## Configuring your box
+## Configure mehstation
 
-As said before, you'll use `mehstation-config` to configure your box.
+There is two ways to configure mehstation:
 
-First thing to do after having started mehstation-config is to load the database.db file to edit. This is the file inside the `mehstation` directory that you want to edit.
-
-A list of platforms appear on the left of the app. By clicking on one, you'll be able to configure how the platform appears in mehstation, which executables can be launched by this platform and all the resources / images to show when selecting an executable.
-
-
-
+  * [A new and clean install](Clean install)
+  * [By importing EmulationStation configuration](Import from EmulationStation)

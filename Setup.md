@@ -49,7 +49,7 @@ Two tabs are available on the right:
 
 Directly goes to the second tab to edit the platform settings.
 
-![Platform settings](http://c.remy.io/vVAHBO6f)
+![Platform settings](http://c.remy.io/plt5kyKn)
 
 Fields explanation:
   * Platform name: the name displayed inside `mehstation` for this platform

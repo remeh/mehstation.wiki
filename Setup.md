@@ -37,7 +37,7 @@ Creating a platform is easy : launch `mehstation-config` and go to the menu `Fil
 
 Your database.db is ready for edition. To create a platform, click on the 'Add platform' button in the bottom left of the window. The name of the platform will be prompted, and when finally provided, the platform will be added.
 
-![Create a new platform.](http://c.remy.io/tsFJPY7w)
+![Create a new platform.](http://c.remy.io/oijsi67e)
 
 #### Step 3 - Configuring a platform
 

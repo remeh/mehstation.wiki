@@ -18,7 +18,7 @@ Then, create the new platform we will import from `EmulationStation`:
 
 A prompt will ask you the wanted name for this platform. After having provided a name, the platform will appears in the platforms list.
 
-![Note the assigned number](http://c.remy.io/EdqdqLvf)
+![Note the assigned number](http://c.remy.io/U5u7g17w)
 
 Note the appeared number near the platform’s name : it is the internal ID of the platform in mehstation. You’ll need it to import the `gamelist.xml` file into this platform.
 

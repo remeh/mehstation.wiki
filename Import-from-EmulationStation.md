@@ -14,7 +14,7 @@ To start importing a platform, you must first create it in `mehstation-config`. 
 
 Then, create the new platform we will import from `EmulationStation`:
 
-![Create a new platform.](http://c.remy.io/tsFJPY7w)
+![Create a new platform.](http://c.remy.io/oijsi67e)
 
 A prompt will ask you the wanted name for this platform. After having provided a name, the platform will appears in the platforms list.
 

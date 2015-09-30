@@ -11,8 +11,6 @@ Quick drawing to understand what's going on:
 
 ## Configure mehstation
 
-Go to the page : [Configuration](Configuration)
-You will maybe also interested by the fact that you can import the platform's configuration from **EmulationStation** : [Import from EmulationStation](Import from EmulationStation)
+Go to the page : [Configuration](Configuration).
 
-  * [A new and clean install](Clean install)
-  * [By importing EmulationStation configuration](Import from EmulationStation)
+You will maybe also interested by the fact that you can import the platform's configuration from **EmulationStation** : [Import from EmulationStation](Import from EmulationStation)

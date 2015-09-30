@@ -33,6 +33,10 @@ A tool called `mehstation-config` has been created to easily edit this file and 
 
 If you were previously using `EmulationStation`, you can import your existing configuration. (See [Setup - From EmulationStation](https://github.com/remeh/mehstation/wiki/Setup#2-from-emulationstation))
 
+Creating a platform is easy : launch `mehstation-config` and go to the menu `File > Open` then select your `database.db` to open it.
+
+Your database.db is ready for edition. To create a platform, click on the '+' button in the bottom left of the window. The name of the platform will be prompted, and when finally provided, the platform will be added.
+
 ### 2. From EmulationStation
 
 Setuping the mehstation front-end could be done using an existing install of `EmulationStation`. A tool has been created to convert a  `gamelist.xml` of `EmulationStation` inside the internal database of `mehstation`.

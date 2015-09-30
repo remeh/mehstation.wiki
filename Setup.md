@@ -1,12 +1,37 @@
 # Setup mehstation
-How to setup and configure mehstation
+
+How to setup and configure mehstation.
 
 ## Introduction
 
-**TODO**
+## Download
 
 ## Setup
 ### 1. Clean setup
+
+A clean setup means creating a mehstation database from scratch. You will need to configure each platforms (which are the emulators, the virtual machines, and so on) and each of their executables (which are the roms of the emulators, the images for the virtual machines, etc.)
+
+To do so, a complete configuration tool called `mehstation-config` has been created.
+
+The full list of steps to setup `mehstation`:
+  1. Configuring mehstation: the resolution, full screen or not, etc.
+  2. Creating a platform in `mehstation-config`
+  3. Setting some resources for the platform: a name, an icon, a background to use in the menu, the command to execute,
+  4. Adding executables to the platform: for each executable you can fill information such as: the filepath of the executable, a full description, an icon, screenshots, fan arts, a preview video, etc.
+  5. Repeat at step 2 for each platform.
+
+#### Step 1 - Configuring mehstation
+
+Simple step, the first thing to do is to edit the `mehstation.conf` file to customize some of the runtime options: the resolution, do you want to have a fullscreen window, the repetition frequency of the input...
+
+#### Step 2 - Creating a platform
+
+In the `mehstation` directory, there is a file called `database.db`.
+This file contains all the information to display the platforms, the executables, their images and so on.
+
+A tool called `mehstation-config` has been created to easily edit this file and configuring your assets.
+
+If you were previously using `EmulationStation`, you can import your existing configuration. (See #2)
 
 ### 2. From EmulationStation
 

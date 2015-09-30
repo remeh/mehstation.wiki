@@ -31,7 +31,7 @@ This file contains all the information to display the platforms, the executables
 
 A tool called `mehstation-config` has been created to easily edit this file and configuring your assets.
 
-If you were previously using `EmulationStation`, you can import your existing configuration. (See <https://github.com/remeh/mehstation/wiki/Setup#2-from-emulationstation>)
+If you were previously using `EmulationStation`, you can import your existing configuration. (See [Setup - From EmulationStation](https://github.com/remeh/mehstation/wiki/Setup#2-from-emulationstation))
 
 ### 2. From EmulationStation
 

@@ -37,6 +37,8 @@ Creating a platform is easy : launch `mehstation-config` and go to the menu `Fil
 
 Your database.db is ready for edition. To create a platform, click on the '+' button in the bottom left of the window. The name of the platform will be prompted, and when finally provided, the platform will be added.
 
+![Create a new platform.](http://c.remy.io/tsFJPY7w)
+
 ### 2. From EmulationStation
 
 Setuping the mehstation front-end could be done using an existing install of `EmulationStation`. A tool has been created to convert a  `gamelist.xml` of `EmulationStation` inside the internal database of `mehstation`.

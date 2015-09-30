@@ -41,3 +41,12 @@ Your database.db is ready for edition. To create a platform, click on the 'Add p
 
 #### Step 3 - Configuring a platform
 
+You can now click on the newly created platform to start editing it.
+
+Two tabs are available on the right:
+  * The first tab '*Executables*' is here to configure each executable of the platform.
+  * The second tab '*Platform settings*' are a few fields to configure the platform itself.
+
+Directly goes to the second tab to edit the platform settings.
+
+(Platform settings)[http://c.remy.io/vVAHBO6f]

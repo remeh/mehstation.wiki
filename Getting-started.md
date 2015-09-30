@@ -13,4 +13,4 @@ Quick drawing to understand what's going on:
 
 Go to the page : [Configuration](Configuration).
 
-You will maybe also interested by the fact that you can import the platform's configuration from **EmulationStation** : [Import from EmulationStation](Import from EmulationStation)
+Maybe you already have some emulators configured into EmulationStation and so you'll maybe want to [Import from EmulationStation](Import from EmulationStation).

@@ -49,4 +49,10 @@ Two tabs are available on the right:
 
 Directly goes to the second tab to edit the platform settings.
 
-(Platform settings)[http://c.remy.io/vVAHBO6f]
+!(Platform settings)[http://c.remy.io/vVAHBO6f]
+
+Fields explanation:
+  * Platform name: the name displayed inside `mehstation` for this platform
+  * Command: which command should be launched to start this platform. **Important**: an extra parameter %exec% must be set to indicate to the launcher where the executable file must be found. Ex:
+    * `/usr/bin/dosbox %exec`
+    * `C:\Emulators\RetroArch.exec -L core.dll %exec%`

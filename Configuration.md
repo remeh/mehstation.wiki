@@ -43,7 +43,7 @@ Directly goes to the second tab to edit the platform settings.
 Fields explanation:
   * Platform name: the name displayed inside `mehstation` for this platform
   * Command: which command should be launched to start this platform. **Important**: an extra parameter `%exec%` must be set to indicate to the launcher where the executable file must be replaced. Ex:
-    * `/usr/bin/dosbox %exec`
+    * `/usr/bin/dosbox %exec%`
     * `C:\Emulators\RetroArch.exe -L core.dll %exec%`
   * Icon filepath: the icon which will be displayed for this platform in `mehstation`
   * Background filepath: the background to display when this platform is selected in the `mehstation` platforms list. 

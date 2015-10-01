@@ -70,4 +70,22 @@ This is straight-forward but don't forget to save your changes by clicking on th
 
 ##### Resources
 
-After having
+After having set those basics information, you can add resources to the executable to have a nicer display of the executables' information inside mehstation.
+Nothing is mandatory in the resources but to add some of them create a really nicer overview of the executable during the executable selection.
+
+There is 5 kind of resources:
+  * Screenshot: screenshots display at the bottom of the executable description, to display what the executable looks like.
+  * Fanart: a fan-art is displayed in the same manner as the screenshots inside mehstation.
+  * Cover: the cover is the main image representing the executable displayed in the top-right corner inside mehstation. For example with an emulated game, it would be the box cover of the game.
+  * Logo: the logo is most-of-the-time a nice banner of the executable.
+  * Video: if provided, mehstation will play a video during the executable selection. It's great to be able to preview what'll be launched.
+
+**TODO** Screenshot inside mehstation of a configured executable
+
+Creating a resource is easy:
+  1. Click on the 'New resource button',
+  2. Select the filepath to the resource (except for videos, a preview of the image will be available),
+  3. Select the type of the resource,
+  4. Finally save the resource.
+
+If you want to have a lot of resources into the executable, there is keyboard shortcuts set on the actions (_S_ave can for example be activated by doing Alt-S).

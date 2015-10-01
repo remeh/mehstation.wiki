@@ -56,6 +56,8 @@ You'll now need to add the executable you want to launch with this platform. Go 
 
 ![New Executable](http://c.remy.io/VZQEefYP)
 
+##### Basics
+
 Right now, you can start editing the information on the executable in the 'Basics' tab.
 
 Fields explanation:
@@ -64,5 +66,8 @@ Fields explanation:
   * Filepath: this is where you direct to the file that the platform will need to execute (it will replace the %exec% flag set in the platform launch command). For example, if the platform is an emulator, the filepath would be the absolute filepath to the ROM to start the emulator with.
   * Genres, Publisher, Developer, Release date, Players, Rating and Description: extra information you can set on this executable, which will be displayed inside mehstation.
 
+This is straight-forward but don't forget to save your changes by clicking on the "Save" button.
 
+##### Resources
 
+After having

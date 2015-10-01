@@ -52,7 +52,7 @@ Don't forget to click on the "Save" button to apply the changes.
 
 #### Step 4 - Add executables to the platform
 
-You'll now need to add the executable you want to launch with this platform. Go back to the tab 'Executables' and click on the 'New executable' button. A new executable will be created and selected in the list and you'll have something like this:
+You'll now need to add the executables you want to launch with this platform. Go back to the tab 'Executables' and click on the 'New executable' button. A new executable will be created and selected in the list and you'll have something like this:
 
 ![New Executable](http://c.remy.io/VZQEefYP)
 

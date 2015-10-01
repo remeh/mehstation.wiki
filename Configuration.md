@@ -80,7 +80,7 @@ There is 5 kind of resources:
   * Logo: the logo is most-of-the-time a nice banner of the title of the executable.
   * Video: if provided, mehstation will play a video during the executable selection. It's great to be able to preview what'll be launched.
 
-**TODO** Screenshot inside mehstation of a configured executable
+![Example inside mehstation](http://c.remy.io/IQBHXsBq)
 
 Creating a resource:
   1. Click on the 'New resource button',

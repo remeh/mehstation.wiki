@@ -88,4 +88,4 @@ Creating a resource:
   3. Select the type of the resource,
   4. Finally, save.
 
-If you want to have a lot of resources into the executable, there is keyboard shortcuts set on the actions (_S_ave can for example be activated by doing Alt-S).
+If you want to have a lot of resources into the executable, there is keyboard shortcuts set on the actions (**S**ave can for example be activated by doing Alt-S, 'Screensho**t**' can be selected by doing Alt-T, ...).

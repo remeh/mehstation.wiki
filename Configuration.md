@@ -44,8 +44,25 @@ Fields explanation:
   * Platform name: the name displayed inside `mehstation` for this platform
   * Command: which command should be launched to start this platform. **Important**: an extra parameter `%exec%` must be set to indicate to the launcher where the executable file must be replaced. Ex:
     * `/usr/bin/dosbox %exec`
-    * `C:\Emulators\RetroArch.exec -L core.dll %exec%`
+    * `C:\Emulators\RetroArch.exe -L core.dll %exec%`
   * Icon filepath: the icon which will be displayed for this platform in `mehstation`
   * Background filepath: the background to display when this platform is selected in the `mehstation` platforms list. 
 
 Don't forget to click on the "Save" button to apply the changes.
+
+#### Step 4 - Add executables to the platform
+
+You'll now need to add the executable you want to launch with this platform. Go back to the tab 'Executables' and click on the 'New executable' button. A new executable will be created and selected in the list and you'll have something like this:
+
+![New Executable](http://c.remy.io/VZQEefYP)
+
+Right now, you can start editing the information on the executable in the 'Basics' tab.
+
+Fields explanation:
+
+  * Name: the name that will be displayed inside mehstation
+  * Filepath: this is where you direct to the file that the platform will need to execute (it will replace the %exec% flag set in the platform launch command). For example, if the platform is an emulator, the filepath would be the absolute filepath to the ROM to start the emulator with.
+  * Genres, Publisher, Developer, Release date, Players, Rating and Description: extra information you can set on this executable, which will be displayed inside mehstation.
+
+
+

@@ -22,7 +22,7 @@ Note that it makes sense to select many platforms for some emulators.
 
 Fields explanation:
   * Executables directory: where your games are located on your filesystem.
-  * Extensions to scan: when looking in this directory for games, the scraper will only looks for some extensions, fill them here either using the checkboxes or the text field.
+  * Extensions to scan: when looking in this directory for games, the scraper will only looks for some extensions, fill them here either using the checkboxes or the text field (or both).
   * Output directory: where the resources will be stored on your filesystem.
 
 ![Configure the scraper](http://c.remy.io/WPgLh6cH)

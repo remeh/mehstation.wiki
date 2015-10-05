@@ -6,7 +6,7 @@ You've just created a platform which is an emulator and you want to automaticall
 
 ## Step 1 - Launch the wizard
 
-First you have to select the platform for which you'll scrape games' resources.
+First you have to select the platform for which you'll scrape games' resources and then click on `File > Scraping`.
 
 ![Select the platform and start the scraping](http://c.remy.io/vmveJfxe)
 

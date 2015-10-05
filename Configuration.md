@@ -52,6 +52,8 @@ Don't forget to click on the "Save" button to apply the changes.
 
 #### Step 4 - Add executables to the platform
 
+**NOTE** - If the platform is an emulator and you want to automatically configure all the executables, go to "[Automatically scrape games resources](https://github.com/remeh/mehstation/wiki/Automatically-scrape-games-resources)".
+
 You'll now need to add the executables you want to launch with this platform. Go back to the tab 'Executables' and click on the 'New executable' button. A new executable will be created and selected in the list and you'll have something like this:
 
 ![New Executable](http://c.remy.io/VZQEefYP)

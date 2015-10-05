@@ -2,7 +2,7 @@
 
 You've just created a platform which is an emulator and you want to automatically configure all your games.
 
-`mehstation-config` provides an easy way to scrape all the resources (screenshots, cover, title, description, ...) automatically from <TheGamesDB.net>. 
+`mehstation-config` provides an easy way to scrape all the resources (screenshots, cover, title, description, ...) automatically from <http://TheGamesDB.net>. 
 
 ## Step 1 - Launch the wizard
 

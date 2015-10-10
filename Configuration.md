@@ -20,11 +20,9 @@ Simple step, the first thing to do is to edit the `mehstation.conf` file to cust
 In the `mehstation` directory, there is a file called `database.db`.
 This file contains all the information to display the platforms, the executables, their images and so on.
 
-A tool called `mehstation-config` has been created to easily edit this file and configuring your assets.
+A tool called `mehstation-config` has been created to easily edit this file and configuring your assets, go to the menu `File > Open` then select your `database.db` to open it.
 
 If you were previously using `EmulationStation`, you can import your existing configuration. (See [Import from EmulationStation](https://github.com/remeh/mehstation/wiki/Import-from-EmulationStation))
-
-Creating a platform is easy : launch `mehstation-config` and go to the menu `File > Open` then select your `database.db` to open it.
 
 Your database.db is ready for edition. To create a platform, click on the 'Add platform' button in the bottom left of the window. The name of the platform will be prompted, and when finally provided, the platform will be added.
 

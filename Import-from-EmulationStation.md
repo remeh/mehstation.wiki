@@ -23,3 +23,9 @@ A prompt will ask you the wanted name for this platform. After having provided a
 Select the platform for which you want to import a `gamelist.xml` file, then click on `File > Import from EmulationStation`
 
 ![Start the import process](http://c.remy.io/3A6THpq9)
+
+A window'll open and you'll just need to go looking for the `gamelist.xml` file to import.
+
+![Launch the import](http://c.remy.io/gxefgJaL)
+
+Wait a few seconds for the import to compute, when the window's closing, the import is done and you can watch the result in the executables list of your platform.

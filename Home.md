@@ -18,7 +18,7 @@
 
  * [Compilation guide for the Raspberry Pi Model B](Compilation guide (Raspberry))
 
-# Configure mehstation
+# Configure
 
 Go to the page : [Configuration](Configuration).
 

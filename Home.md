@@ -10,13 +10,13 @@
 
 ## ArchLinux
 
- * [Compilation guide (ArchLinux)](Compilation guide (ArchLinux))
+ * [Compilation guide for ArchLinux](Compilation guide (ArchLinux))
 
 ## Windows
 
 ## Raspberry
 
- * [Compilation guide (Raspberry)](Compilation guide for the Raspberry Pi Model B)
+ * [Compilation guide for the Raspberry Pi Model B](Compilation guide (Raspberry))
 
 # Configure mehstation
 

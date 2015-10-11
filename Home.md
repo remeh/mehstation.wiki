@@ -10,7 +10,7 @@
 
 ## ArchLinux
 
- * [Compilation guide (ArchLinux)](Compilation guide for ArchLinux)
+ * [Compilation guide (ArchLinux)](Compilation guide (ArchLinux))
 
 ## Windows
 

@@ -45,11 +45,29 @@ sudo make install
 
 ## SDL2_ttf
 
-**TODO**
+Download and compile the latest version from <https://www.libsdl.org/projects/SDL_ttf/>.
+
+```
+wget https://www.libsdl.org/projects/SDL_ttf/release/SDL2_ttf-2.0.12.tar.gz
+tar xf SDL2_ttf-2.0.12.tar.gz
+cd SDL2_ttf-2.0.12
+./configure
+make
+sudo make install
+```
 
 ## SQLite3
 
-**TODO**
+SQLite is straight-foward to compile, get the latest from <https://sqlite.org>
+
+```
+wget https://www.sqlite.org/2015/sqlite-autoconf-3081101.tar.gz
+tar xf sqlite-autoconf-3081101.tar.gz
+cd sqlite-autoconf-3081101
+./configure
+make
+sudo make install
+```
 
 ## ffmpeg
 

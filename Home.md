@@ -10,6 +10,8 @@
 
 ## ArchLinux
 
+ * [Compilation guide (ArchLinux)](Compilation guide for ArchLinux)
+
 ## Windows
 
 ## Raspberry

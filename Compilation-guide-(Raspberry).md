@@ -1,4 +1,4 @@
-It is possible to run `mehstation` on a Raspberry but you'll need to manually compile it. It'l take a lot of times as you'll need to compile some large libraries: `ffmpeg`, `sqlite3`, `SDL2`, `SDL2_image`, `SDL2_ttf`.
+It is possible to run `mehstation` on a Raspberry, you will need to manually compile it. It will take some time as you'll need to compile some large libraries if not already available: `ffmpeg`, `sqlite3`, `SDL2`, `SDL2_image`, `SDL2_ttf`.
 
 # Raspbian
 
@@ -17,7 +17,7 @@ sudo apt-get install build-essential libfreeimage-dev libopenal-dev libpango1.0-
 Download the latest release of SDL2 and open it. As the time of writing:
 
 ```
-curl https://www.libsdl.org/release/SDL2-2.0.3.tar.gz -o SDL2-2.0.3.tar.gz
+wget https://www.libsdl.org/release/SDL2-2.0.3.tar.gz
 tar xf SDL2-2.0.3.tar.gz
 cd SDL2-2.0.3
 ```
@@ -32,7 +32,16 @@ sudo make install
 
 ## SDL2_image
 
-**TODO**
+Download and compile the latest version from <https://www.libsdl.org/projects/SDL_image/>.
+
+```
+wget https://www.libsdl.org/projects/SDL_image/release/SDL2_image-2.0.0.tar.gz
+tar xf SDL2_image-2.0.0.tar.gz
+cd SDL2_image-2.0.0
+./configure
+make
+sudo make install
+```
 
 ## SDL2_ttf
 

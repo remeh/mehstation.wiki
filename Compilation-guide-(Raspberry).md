@@ -1,6 +1,6 @@
 It is possible to run `mehstation` on a Raspberry, you will need to manually compile it. It will take some time as you'll need to compile some large libraries if not already available: `ffmpeg`, `sqlite3`, `SDL2`, `SDL2_image`, `SDL2_ttf`.
 
-# Raspbian
+# Target
 
 This guide has been redacted using Raspbian Wheezy 2015-05-05 on Raspberry Pi model B.
 
@@ -9,7 +9,7 @@ This guide has been redacted using Raspbian Wheezy 2015-05-05 on Raspberry Pi mo
 Some basics packages are needed to compile everything:
 
 ```
-sudo apt-get install build-essential libfreeimage-dev libopenal-dev libpango1.0-dev libsndfile-dev libudev-dev libasound2-dev libjpeg8-dev libtiff5-dev libwebp-dev automake
+sudo apt-get install git cmake build-essential libfreeimage-dev libopenal-dev libpango1.0-dev libsndfile-dev libudev-dev libasound2-dev libjpeg8-dev libtiff5-dev libwebp-dev automake
 ```
 
 ## SDL2
@@ -69,11 +69,47 @@ make
 sudo make install
 ```
 
-## ffmpeg
+## FFmpeg
 
-This will be the longest thing to compile. **TODO**
+### H264 support
+
+This part is not mandatory but is recommended because many videos use this codec. We will clone it from its Git repository.
+
+```
+git clone git://git.videolan.org/x264
+cd x264
+./configure --host=arm-unknown-linux-gnueabi --enable-static --disable-opencl
+make
+sudo make install
+```
+
+### FFmpeg
+
+It's time to power up the coffee machine or to prepare a sandwich:
+
+```
+git clone git://source.ffmpeg.org/ffmpeg.git
+cd ffmpeg
+sudo ./configure --arch=armel --target-os=linux --enable-gpl --enable-libx264 --enable-nonfree
+make
+sudo make install
+```
+
+## mehstation
+
+Finally, we will compile mehstation, from its git repository to build the latest version:
+
+```
+git clone https://github.com/remeh/mehstation
+cd mehstation
+cmake .
+make
+```
+
+The binary `mehstation` will now be ready to used.
 
 # Sources
 
 This guide has been redacted with help from:
  * https://solarianprogrammer.com/2015/01/22/raspberry-pi-raspbian-getting-started-sdl-2/
+ * http://www.jeffreythompson.org/blog/2014/11/13/installing-ffmpeg-for-raspberry-pi/

@@ -85,7 +85,7 @@ sudo make install
 
 ### FFmpeg
 
-It's time to power up the coffee machine or to prepare a sandwich:
+It's time to grab a coffee or to prepare a sandwich:
 
 ```
 git clone git://source.ffmpeg.org/ffmpeg.git

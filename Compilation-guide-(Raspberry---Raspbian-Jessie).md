@@ -1,0 +1,102 @@
+It is possible to run `mehstation` on a Raspberry, you will need to manually compile it. It will take some time as you'll need to compile some large libraries if not already available: `ffmpeg`, `sqlite3`, `SDL2`, `SDL2_image`, `SDL2_ttf`.
+
+# Target
+
+This guide has been redacted using Raspbian Jessie on Raspberry Pi model B.
+
+## Basics
+
+We'll free some disk space by removing useless packages:
+
+```
+sudo apt-get remove wolfram-engine libreoffice-core
+```
+
+Some basics packages are needed to compile everything:
+
+```
+sudo apt-get install git cmake build-essential libfreeimage-dev libopenal-dev libpango1.0-dev libsndfile-dev libudev-dev libasound2-dev libjpeg8-dev libtiff5-dev libwebp-dev automake cmake libsqlite3-dev libavutil-dev libavcodec-dev libavformat-dev git
+```
+
+## SDL2
+
+Download the latest release of SDL2 and open it. As the time of writing:
+
+```
+wget https://www.libsdl.org/release/SDL2-2.0.3.tar.gz
+tar xf SDL2-2.0.3.tar.gz
+cd SDL2-2.0.3
+```
+
+Start `configure` ensuring to use the OpenGL ES backend. This way, we can start `mehstation` without having an X11 instance running.
+
+```
+../configure --disable-pulseaudio --disable-esd --disable-video-mir --disable-video-wayland --disable-video-x11 --disable-video-opengl
+make
+sudo make install
+```
+
+## SDL2_image
+
+Download and compile the latest version from <https://www.libsdl.org/projects/SDL_image/>.
+
+```
+wget https://www.libsdl.org/projects/SDL_image/release/SDL2_image-2.0.0.tar.gz
+tar xf SDL2_image-2.0.0.tar.gz
+cd SDL2_image-2.0.0
+./configure
+make
+sudo make install
+```
+
+## SDL2_ttf
+
+Download and compile the latest version from <https://www.libsdl.org/projects/SDL_ttf/>.
+
+```
+wget https://www.libsdl.org/projects/SDL_ttf/release/SDL2_ttf-2.0.12.tar.gz
+tar xf SDL2_ttf-2.0.12.tar.gz
+cd SDL2_ttf-2.0.12
+./configure
+make
+sudo make install
+```
+
+## mehstation
+
+The system is now ready to compile mehstation from its git repository:
+
+```
+git clone https://github.com/remeh/mehstation
+cd mehstation
+cmake .
+make
+```
+
+The binary `mehstation` will now be ready to used.
+
+## mehstation-config
+
+The configuration tool can also be compiled to run on the Raspberry Pi.
+
+First, install some packages:
+
+```
+qt4-qmake qt4-dev-tools
+```
+
+Then, we'll download the latest sources of `mehstation-config` and compile them:
+
+```
+git clone https://github.com/remeh/mehstation-config
+cd mehstation-config
+qmake
+make
+```
+
+The app can now be started by typing: `./mehstation-config`
+
+# Sources
+
+This guide has been redacted with help from:
+ * https://solarianprogrammer.com/2015/01/22/raspberry-pi-raspbian-getting-started-sdl-2/

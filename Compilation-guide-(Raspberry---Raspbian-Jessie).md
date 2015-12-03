@@ -73,7 +73,7 @@ cmake .
 make
 ```
 
-The binary `mehstation` will now be ready to used.
+The binary `mehstation` will now be ready to use.
 
 ## mehstation-config
 
@@ -82,7 +82,7 @@ The configuration tool can also be compiled to run on the Raspberry Pi.
 First, install some packages:
 
 ```
-qt4-qmake qt4-dev-tools
+qt5-qmake qtbase5-dev
 ```
 
 Then, we'll download the latest sources of `mehstation-config` and compile them:

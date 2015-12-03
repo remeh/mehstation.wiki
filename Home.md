@@ -16,7 +16,7 @@
 
 ## Raspberry
 
- * [Compilation guide for the Raspberry Pi Model B](Compilation guide (Raspberry Rasbian Jessie))
+ * [Compilation guide for the Raspberry Pi Model B](Compilation guide (Raspberry Raspbian Jessie))
 
 # Configure
 

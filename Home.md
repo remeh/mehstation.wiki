@@ -8,15 +8,17 @@
 
 ## Debian
 
+ * [Compilation guide for Debian Jessie](Compilation guide on Debian Jessie)
+
 ## ArchLinux
 
- * [Compilation guide for ArchLinux](Compilation guide (ArchLinux))
+ * [Compilation guide for ArchLinux](Compilation guide on ArchLinux)
 
 ## Windows
 
 ## Raspberry
 
- * [Compilation guide for the Raspberry Pi Model B](Compilation guide (Raspberry Raspbian Jessie))
+ * [Compilation guide for the Raspberry Pi Model B](Compilation guide on Raspberry Raspbian Jessie))
 
 # Configure
 

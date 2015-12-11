@@ -1,4 +1,4 @@
-Introduction TODO TODO
+Compiling mehstation and mehstation-config on Debian Jessie is easy because all the necessary libs are already available in the package repositories.
 
 # Target
 
@@ -40,13 +40,8 @@ Then, we'll download the latest sources of `mehstation-config` and compile them:
 ```
 git clone https://github.com/remeh/mehstation-config
 cd mehstation-config
-qmake
+/usr/lib/x86_64-linux-gnu/qt5/bin/qmake
 make
 ```
 
 The app can now be started by typing: `./mehstation-config`
-
-# Sources
-
-This guide has been redacted with help from:
- * https://solarianprogrammer.com/2015/01/22/raspberry-pi-raspbian-getting-started-sdl-2/

@@ -15,7 +15,7 @@ sudo apt-get remove wolfram-engine libreoffice-core
 Some basics packages are needed to compile everything:
 
 ```
-sudo apt-get install git cmake build-essential libfreeimage-dev libopenal-dev libpango1.0-dev libsndfile-dev libudev-dev libasound2-dev libjpeg8-dev libtiff5-dev libwebp-dev automake cmake libsqlite3-dev libavutil-dev libavcodec-dev libavformat-dev git
+sudo apt-get install git cmake build-essential libfreeimage-dev libopenal-dev libpango1.0-dev libsndfile-dev libudev-dev libasound2-dev libjpeg9-dev libtiff5-dev libwebp-dev automake cmake libsqlite3-dev libavutil-dev libavcodec-dev libavformat-dev git
 ```
 
 ## SDL2
@@ -31,7 +31,7 @@ cd SDL2-2.0.3
 Start `configure` ensuring to use the OpenGL ES backend. This way, we can start `mehstation` without having an X11 instance running.
 
 ```
-../configure --disable-pulseaudio --disable-esd --disable-video-mir --disable-video-wayland --disable-video-x11 --disable-video-opengl
+../configure --prefix=/usr --disable-pulseaudio --disable-esd --disable-video-mir --disable-video-wayland --disable-video-x11 --disable-video-opengl
 make
 sudo make install
 ```
@@ -44,7 +44,7 @@ Download and compile the latest version from <https://www.libsdl.org/projects/SD
 wget https://www.libsdl.org/projects/SDL_image/release/SDL2_image-2.0.0.tar.gz
 tar xf SDL2_image-2.0.0.tar.gz
 cd SDL2_image-2.0.0
-./configure
+./configure --prefix=/usr
 make
 sudo make install
 ```
@@ -57,7 +57,7 @@ Download and compile the latest version from <https://www.libsdl.org/projects/SD
 wget https://www.libsdl.org/projects/SDL_ttf/release/SDL2_ttf-2.0.12.tar.gz
 tar xf SDL2_ttf-2.0.12.tar.gz
 cd SDL2_ttf-2.0.12
-./configure
+./configure --prefix=/usr
 make
 sudo make install
 ```

@@ -9,7 +9,7 @@ This guide has been redacted using Raspbian Jessie on Raspberry Pi model B.
 We'll free some disk space by removing useless packages:
 
 ```
-sudo apt-get remove wolfram-engine libreoffice-core
+sudo apt-get remove wolfram-engine libreoffice-core pypy-upstream pypy-upstream-doc oracle-java8-jdk nodejs nodejs-legacy
 ```
 
 Some basics packages are needed to compile everything:

@@ -104,6 +104,7 @@ git clone https://github.com/remeh/mehstation
 cd mehstation
 cmake .
 make
+sudo make install
 ```
 
 The binary `mehstation` will now be ready to used.

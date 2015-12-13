@@ -29,9 +29,10 @@ Then compile mehstation:
 
 ```
 make -j4
+sudo make install
 ```
 
-The `mehstation` binary is now available in the current directory.
+The `mehstation` binary is now ready.
 
 # mehstation-config
 

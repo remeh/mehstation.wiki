@@ -1,4 +1,4 @@
-It is possible to run `mehstation` on a Raspberry, you will need to manually compile it. It will take some time as you'll need to compile some large libraries if not already available: `ffmpeg`, `sqlite3`, `SDL2`, `SDL2_image`, `SDL2_ttf`.
+It is possible to run `mehstation` on a Raspberry, you will need to manually compile it. You'll need to compile some libraries: `SDL2`, `SDL2_image`, `SDL2_ttf`.
 
 # Target
 

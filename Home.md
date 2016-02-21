@@ -2,7 +2,7 @@
 
 `mehstation` is the main frontend of your box, with a nice interface with keyboard/gamepad support, displaying all the configured platforms and their executables (ex: emulator and their roms).
 
-`mehstation-config` is an app to configure your `mehstation` setup (editing the `database.db` file inside mehstation).
+`mehstation-config` is an app to configure your `mehstation` setup (editing the `database.db` file of mehstation).
 
 # Configure
 

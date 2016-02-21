@@ -2,7 +2,7 @@ It is possible to run `mehstation` on a Raspberry, you will need to manually com
 
 # Target
 
-This guide has been redacted using Raspbian Jessie on Raspberry Pi model B.
+This guide has been redacted using Raspbian Jessie on Raspberry Pi 2 but mehstation is known to be working on the Raspberry Pi 1 type B.
 
 ## Basics
 
@@ -31,7 +31,7 @@ cd SDL2-2.0.3
 We will `configure` the build to ensure the use of the OpenGL ES backend. This way, we can start `mehstation` with or without having an X11 instance running.
 
 ```
-./configure --prefix=/usr/local --disable-pulseaudio --disable-esd --disable-video-mir --disable-video-wayland --disable-video-x11 --disable-video-opengl
+./configure --host=armv7l-raspberry-linux-gnueabihf --disable-pulseaudio --disable-esd --disable-video-mir --disable-video-wayland --disable-video-x11 --disable-video-opengl
 make
 sudo make install
 ```

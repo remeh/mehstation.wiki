@@ -91,7 +91,7 @@ Then, we'll download the latest sources of `mehstation-config` and compile them:
 ```
 git clone https://github.com/remeh/mehstation-config
 cd mehstation-config
-qmake
+/usr/lib/arm-linux-gnueabihf/qt5/bin/qmake
 make
 ```
 

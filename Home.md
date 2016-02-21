@@ -4,7 +4,13 @@
 
 `mehstation-config` is an app to configure your `mehstation` setup (editing the `database.db` file inside mehstation).
 
-# Setup
+# Configure
+
+Go to the page : [Configuration](Configuration).
+
+Maybe you already have some emulators configured into EmulationStation and so you'll want to [Import from EmulationStation](Import from EmulationStation).
+
+# Compilation
 
 ## Debian
 
@@ -16,12 +22,8 @@
 
 ## Windows
 
+ * Documentation WIP
+
 ## Raspberry
 
  * [Compilation guide for the Raspberry Pi Model B](Compilation guide on Raspberry Raspbian Jessie)
-
-# Configure
-
-Go to the page : [Configuration](Configuration).
-
-Maybe you already have some emulators configured into EmulationStation and so you'll want to [Import from EmulationStation](Import from EmulationStation).

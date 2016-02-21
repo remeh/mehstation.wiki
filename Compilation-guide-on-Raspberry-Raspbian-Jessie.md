@@ -28,10 +28,10 @@ tar xf SDL2-2.0.3.tar.gz
 cd SDL2-2.0.3
 ```
 
-Start `configure` ensuring to use the OpenGL ES backend. This way, we can start `mehstation` without having an X11 instance running.
+We will `configure` the build to ensure the use of the OpenGL ES backend. This way, we can start `mehstation` with or without having an X11 instance running.
 
 ```
-../configure --prefix=/usr --disable-pulseaudio --disable-esd --disable-video-mir --disable-video-wayland --disable-video-x11 --disable-video-opengl
+./configure --prefix=/usr/local --disable-pulseaudio --disable-esd --disable-video-mir --disable-video-wayland --disable-video-x11 --disable-video-opengl
 make
 sudo make install
 ```
@@ -44,7 +44,7 @@ Download and compile the latest version from <https://www.libsdl.org/projects/SD
 wget https://www.libsdl.org/projects/SDL_image/release/SDL2_image-2.0.0.tar.gz
 tar xf SDL2_image-2.0.0.tar.gz
 cd SDL2_image-2.0.0
-./configure --prefix=/usr
+./configure --prefix=/usr/local
 make
 sudo make install
 ```
@@ -57,7 +57,7 @@ Download and compile the latest version from <https://www.libsdl.org/projects/SD
 wget https://www.libsdl.org/projects/SDL_ttf/release/SDL2_ttf-2.0.12.tar.gz
 tar xf SDL2_ttf-2.0.12.tar.gz
 cd SDL2_ttf-2.0.12
-./configure --prefix=/usr
+./configure --prefix=/usr/local
 make
 sudo make install
 ```

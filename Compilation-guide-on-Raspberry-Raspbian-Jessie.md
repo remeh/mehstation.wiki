@@ -120,7 +120,7 @@ $GOPATH/bin/gom install
 $GOPATH/bin/gom build
 ```
 
-It creates a binary called `mehtadata` **which must be copied in the same directory as mehstation-config**.cd ../
+It creates a binary called `mehtadata` **which must be copied in the same directory as mehstation-config**.
 
 # Sources
 

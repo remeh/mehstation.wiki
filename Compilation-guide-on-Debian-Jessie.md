@@ -46,3 +46,28 @@ make
 ```
 
 The app can now be started by typing: `./mehstation-config`
+
+## mehtadata
+
+`mehtadata` is a console-line app developed for `mehstation-config` which deals with scraping all the games information, description and so on.
+If you don't need to scrape games resources, it's not mandatory to do this chapter but the "Scraping"  feature won't be usable in `mehstation-config`.
+
+First, we need to setup Go:
+
+```
+sudo apt-get install golang-go
+```
+
+Then, gets the mehtadata sources and compile it:
+
+```
+git clone https://github.com/remeh/mehtadata
+cd mehtadata
+mkdir gopath
+export GOPATH=$(pwd)/gopath
+go get github.com/mattn/gom
+$GOPATH/bin/gom install
+$GOPATH/bin/gom build
+```
+
+It creates a binary called `mehtadata` **which must be copied in the same directory as mehstation-config**.

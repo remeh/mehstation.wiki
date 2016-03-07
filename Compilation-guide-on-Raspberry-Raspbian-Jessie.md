@@ -31,7 +31,7 @@ cd SDL2-2.0.3
 We will `configure` the build to ensure the use of the OpenGL ES backend. This way, we can start `mehstation` with or without having an X11 instance running.
 
 ```
-./configure --host=armv7l-raspberry-linux-gnueabihf --disable-pulseaudio --disable-esd --disable-video-mir --disable-video-wayland --disable-video-x11 --disable-video-opengl
+./configure --prefix=/usr/local --host=armv7l-raspberry-linux-gnueabihf --disable-pulseaudio --disable-esd --disable-video-mir --disable-video-wayland --disable-video-x11 --disable-video-opengl
 make
 sudo make install
 ```
@@ -74,7 +74,11 @@ make
 sudo make install
 ```
 
-The binary `mehstation` will now be ready to use.
+The binary `mehstation` will now be ready to start using this syntax:
+
+```
+LD_LIBRARY_PATH=/usr/local/lib mehstation
+```
 
 ## mehstation-config
 

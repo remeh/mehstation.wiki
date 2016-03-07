@@ -3,6 +3,7 @@ A clean setup means creating a mehstation database from scratch. You will need t
 To do so, a complete configuration tool called `mehstation-config` has been created.
 
 The full list of steps to setup `mehstation`:
+  0. Init the configuration file and database
   1. Configuring mehstation: the resolution, fullscreen or not, etc.
   2. Creating a platform in `mehstation-config`
   3. Setting some resources for the platform: a name, an icon, a background to use in the menu, the command to execute,
@@ -11,9 +12,31 @@ The full list of steps to setup `mehstation`:
 
 The steps 3 to 4 could be automatized due to features in `mehstation-config` such as "[Automatically scrape games resources](https://github.com/remeh/mehstation/wiki/Automatically-scrape-games-resources)" and "[Import from EmulationStation](https://github.com/remeh/mehstation/wiki/Import-from-EmulationStation)".
 
+#### Step 0 - Init the configuration file and database
+
+You just have to start the `mehstation` executable to initialize the database and the `mehstation.conf` file. As it'll probably be the first launch, you can take the time to configure the mapping of your keyboard.
+
+See [Mapping](https://github.com/remeh/mehstation/wiki/Mapping) to do again the mapping step.
+
 #### Step 1 - Configuring mehstation
 
 Simple step, the first thing to do is to edit the `mehstation.conf` file to customize some of the runtime options: the resolution, do you want to have a fullscreen window, the repetition frequency of the input...
+
+##### Linux
+
+The file can be found in:
+```
+~/.config/mehstation
+```
+
+##### Windows
+
+The file can be found in:
+```
+C:/Users/<USER>/AppData/Local/mehstation
+```
+
+Where `<USER>` is your account username.
 
 #### Step 2 - Creating a platform
 

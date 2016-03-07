@@ -12,13 +12,13 @@ The full list of steps to setup `mehstation`:
 
 The steps 3 to 4 could be automatized due to features in `mehstation-config` such as "[Automatically scrape games resources](https://github.com/remeh/mehstation/wiki/Automatically-scrape-games-resources)" and "[Import from EmulationStation](https://github.com/remeh/mehstation/wiki/Import-from-EmulationStation)".
 
-#### Step 0 - Init the configuration file and database
+#### Step 1 - Init the configuration file and database
 
 You just have to start the `mehstation` executable to initialize the database and the `mehstation.conf` file. As it'll probably be the first launch, you can take the time to configure the mapping of your keyboard.
 
 See [Mapping](https://github.com/remeh/mehstation/wiki/Mapping) to do again the mapping step.
 
-#### Step 1 - Configuring mehstation
+#### Step Z - Configuring mehstation
 
 Simple step, the first thing to do is to edit the `mehstation.conf` file to customize some of the runtime options: the resolution, do you want to have a fullscreen window, the repetition frequency of the input...
 
@@ -38,7 +38,7 @@ C:/Users/<USER>/AppData/Local/mehstation
 
 Where `<USER>` is your account username.
 
-#### Step 2 - Creating a platform
+#### Step 3 - Creating a platform
 
 In the `mehstation` directory, there is a file called `database.db`.
 This file contains all the information to display the platforms, the executables, their images and so on.
@@ -51,7 +51,7 @@ Your database.db is ready for edition. To create a platform, click on the 'Add p
 
 ![Create a new platform.](http://c.remy.io/oijsi67e)
 
-#### Step 3 - Configuring a platform
+#### Step 4 - Configuring a platform
 
 You can now click on the newly created platform to start editing it.
 
@@ -73,7 +73,7 @@ Fields explanation:
 
 Don't forget to click on the "Save" button to apply the changes.
 
-#### Step 4 - Add executables to the platform
+#### Step 5 - Add executables to the platform
 
 **NOTE** - If the platform is an emulator and you want to automatically configure all your games go to "[Automatically scrape games resources](https://github.com/remeh/mehstation/wiki/Automatically-scrape-games-resources)".
 

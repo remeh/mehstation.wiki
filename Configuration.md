@@ -18,7 +18,7 @@ You just have to start the `mehstation` executable to initialize the database an
 
 See [Mapping](https://github.com/remeh/mehstation/wiki/Mapping) to do again the mapping step.
 
-#### Step Z - Configuring mehstation
+#### Step 2 - Configuring mehstation
 
 Simple step, the first thing to do is to edit the `mehstation.conf` file to customize some of the runtime options: the resolution, do you want to have a fullscreen window, the repetition frequency of the input...
 

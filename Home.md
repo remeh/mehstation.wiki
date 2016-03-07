@@ -6,9 +6,11 @@
 
 # Configure
 
-Go to the page : [Configuration](Configuration).
+Main page : [Configuration](Configuration).
 
 Maybe you already have some emulators configured into EmulationStation and so you'll want to [Import from EmulationStation](Import from EmulationStation).
+
+To configure the mapping of one your input device : [Mapping](https://github.com/remeh/mehstation/wiki/Mapping)
 
 # Compilation
 

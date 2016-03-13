@@ -3,12 +3,12 @@ A clean setup means creating a mehstation database from scratch. You will need t
 To do so, a complete configuration tool called `mehstation-config` has been created.
 
 The full list of steps to setup `mehstation`:
-  0. Init the configuration file and database
-  1. Configuring mehstation: the resolution, fullscreen or not, etc.
-  2. Creating a platform in `mehstation-config`
-  3. Setting some resources for the platform: a name, an icon, a background to use in the menu, the command to execute,
-  4. Adding executables to the platform: for each executable you can fill information such as: the filepath of the executable, a full description, an icon, screenshots, fan arts, a preview video, etc.
-  5. Repeat at step 2 for each platform.
+  1. Init the configuration file and database
+  2. Configuring mehstation: the resolution, fullscreen or not, etc.
+  3. Creating a platform in `mehstation-config`
+  4. Setting some resources for the platform: a name, an icon, a background to use in the menu, the command to execute,
+  5. Adding executables to the platform: for each executable you can fill information such as: the filepath of the executable, a full description, an icon, screenshots, fan arts, a preview video, etc.
+  6. Repeat at step 2 for each platform.
 
 The steps 3 to 4 could be automatized due to features in `mehstation-config` such as "[Automatically scrape games resources](https://github.com/remeh/mehstation/wiki/Automatically-scrape-games-resources)" and "[Import from EmulationStation](https://github.com/remeh/mehstation/wiki/Import-from-EmulationStation)".
 

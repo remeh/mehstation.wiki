@@ -18,6 +18,13 @@ Some basics packages are needed to compile everything:
 sudo apt-get install git cmake build-essential libfreeimage-dev libopenal-dev libpango1.0-dev libsndfile-dev libudev-dev libasound2-dev libjpeg-dev libtiff5-dev libwebp-dev automake cmake libsqlite3-dev libavutil-dev libavcodec-dev libavformat-dev git
 ```
 
+
+If you don't want to manually compile the following SDL2 dependencies you can use the packages available from the Raspbian Jessie Repositories (you should only have to compile SDL2 packages manually on raspbian Wheezy)
+
+```
+sudo apt-get install libsdl2-dev libsdl2-image-dev libsdl2-ttf-dev
+```
+
 ## SDL2
 
 Download the latest release of SDL2 and open it. As the time of writing:

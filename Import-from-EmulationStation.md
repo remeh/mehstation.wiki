@@ -8,7 +8,8 @@ So, to import all the platforms managed by an `EmulationStation` install, the im
 
 ### Create the platforms in the mehstation database
 
-To start importing a platform, you must first create it in `mehstation-config`.
+To start importing a platform, you must first create it in `mehstation-config`. (Note that if you haven't already launched `mehstation`, you should as it will creates the configuration directory and prepare files).
+
 Launch `mehstation-config`, it'll automatically opens your `database.db` if available in the regular configuration directory or manually go to `File > Open` to indicate its location. 
 
 Then, create the new platform we will import from `EmulationStation`:

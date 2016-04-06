@@ -43,7 +43,7 @@ Where `<USER>` is your account username.
 In the `mehstation` directory, there is a file called `database.db`.
 This file contains all the information to display the platforms, the executables, their images and so on.
 
-A tool called `mehstation-config` has been created to easily edit this file and configure your assets, go to the menu `File > Open` then select your `database.db` to open it.
+A tool called `mehstation-config` has been created to easily edit this file and configure your assets. Starts `mehstation-config`, it'll automatically opens your `database.db` file (if it doesn't or if you want to open a custom mehstation database.db file, go to the menu `File > Open` then indicate the location to open it).
 
 If you were previously using `EmulationStation`, you can import your existing emulators configuration. (See [Import from EmulationStation](https://github.com/remeh/mehstation/wiki/Import-from-EmulationStation))
 

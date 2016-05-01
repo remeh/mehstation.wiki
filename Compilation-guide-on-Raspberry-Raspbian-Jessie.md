@@ -94,7 +94,7 @@ The configuration tool can also be compiled to run on the Raspberry Pi.
 First, install some packages:
 
 ```
-qt5-qmake qtbase5-dev
+sudo apt-get install qt5-qmake qtbase5-dev
 ```
 
 Then, we'll download the latest sources of `mehstation-config` and compile them:

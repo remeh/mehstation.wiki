@@ -61,13 +61,10 @@ sudo apt-get install golang-go
 Then, gets the mehtadata sources and compile it:
 
 ```
-git clone https://github.com/remeh/mehtadata
-cd mehtadata
 mkdir gopath
 export GOPATH=$(pwd)/gopath
-go get github.com/mattn/gom
-$GOPATH/bin/gom install
-$GOPATH/bin/gom build
+go get github.com/remeh/mehtadata
+cp gopath/bin/mehtadata .
 ```
 
 It creates a binary called `mehtadata` **which must be copied in the same directory as mehstation-config**.
